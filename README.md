@@ -32,7 +32,7 @@ It's a single `.py` file with a pygame GUI. Dark mode only, obviously. 🌙
 
 ```bash
 git clone https://github.com/Bandle-dot/Animatronic-Steal-Hunter.git
-cd YOUR-REPO
+cd Animatronic-Steal-Hunter/
 python animatronic_steal_hunter.py
 ```
 
