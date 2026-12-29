@@ -6,10 +6,7 @@ Animatronic Steal Hunter searches eBay, Etsy, Amazon, Google Shopping, Mercari, 
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![GUI](https://img.shields.io/badge/GUI-pygame-black) ![License](https://img.shields.io/badge/License-MIT-green)
 
-> 📸 **Tip:** run the app, take a screenshot, save it as `screenshot.png` next to this README, and uncomment the line below to show it here.
-> <!-- ![Screenshot](screenshot.png) -->
-
----
+<img width="1560" height="951" alt="Screenshot 2026-12-29 092410" src="https://github.com/user-attachments/assets/3c4d6649-a1c2-4000-8595-f78d95aca398" />
 
 ## ✨ Summary
 
@@ -34,7 +31,7 @@ It's a single `.py` file with a pygame GUI. Dark mode only, obviously. 🌙
 ### Run it
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
+git clone https://github.com/Bandle-dot/Animatronic-Steal-Hunter.git
 cd YOUR-REPO
 python animatronic_steal_hunter.py
 ```
